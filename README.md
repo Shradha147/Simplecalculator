@@ -1,1 +1,1 @@
-# Simplecalculator
+# Simple calculator project
